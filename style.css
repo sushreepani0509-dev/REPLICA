@@ -1,0 +1,295 @@
+ *{
+    padding: 0px;
+    margin: 0px;
+    background-color: whitesmoke;
+}
+
+
+
+.Dashboard{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+} 
+
+.left-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.right-header{
+    
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 10px;
+    flex-grow: 1;
+    }
+
+.menu ul{
+    font-family: "Quickstand";
+    color: grey;
+    font-size: 12px;
+    padding: 0px;
+    margin: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;  
+}
+
+    
+    
+
+.menu li{
+    padding: 15px;
+    text-decoration: grey;
+}
+
+.heading {
+    padding: 4px;
+    height: 30px;
+    width: 80%;
+    background-color:white;
+    margin: 15px;
+     border-radius: 2px; 
+    display: flex;
+    flex-wrap: nowrap;  
+    justify-content: flex end;
+}
+
+.box{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    color:white;
+    
+}
+
+
+
+.head{
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    grid-gap: 10px;
+}
+
+ .usage_tab{
+ font-family: "Quicksand", sans-serif ;
+    margin:20px;
+    margin-top:0px;
+    margin-right:0px;
+    padding:2px;
+    height: 100px;
+    width: 400px;
+    background-color: white;
+    border-radius:5px; */
+}
+
+.header{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 15px;
+    font-weight: bold;
+    padding:2px;
+    
+}
+
+.subheader{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 8px;
+    color: grey;
+    padding:2px;
+}
+.menu {
+    height: 20px;
+    width: 60px;
+    background-color: rgb(0, 102, 255);
+    color: white;
+    font-family: "Quicksand",sans-serif ;
+    font-size: 10px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    padding: 2px;
+    border-radius: 5px;
+    margin-left: 20px;
+    
+    background-color: black;
+    
+}
+
+
+.point1{
+    height: 5px;
+    width: 5px;    
+}
+
+.point2{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 15px;
+    background: linear-gradient(to right white,grey);
+}
+ .point3{
+    font-family: "quicksand",sans-serif ;
+    font-size: 15px;
+    color: grey;
+    float: right;
+ }
+  
+    
+ 
+
+ .Projects_tab{
+    background-color: white;
+    height: 90px;
+    width: 500px;
+    margin:20px;
+    border-radius:5px;
+    padding: 5px;
+    margin-top: 0px;
+ }
+
+ 
+
+ .icon{
+    float: left;
+ }
+
+.box2{
+    display: flex;
+    flex-wrap: nowrap;
+    margin-top: 5px;
+    flex-direction: row;
+    align-items: flex-start;
+    margin: 5px;
+    width: 500px;;
+}
+ 
+
+.githubbox{
+    display: flex;
+    flex-wrap: nowrap;
+    background-color: rgb(213, 211, 211);
+    height: 15px;
+    width: 120px;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+
+.text1{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 20px;
+    color: black;
+    padding: 2px;
+}
+
+.githubicon{
+ padding: 2px;
+}
+
+.text3{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 15px;
+    color: black;
+    padding:2px;
+    margin: 5px;
+    margin-bottom: 0px;
+    font-weight: bold;
+}
+
+.text4{
+    display: flex;
+    flex-wrap: nowrap;
+    font-family: "Quicksand",sans-serif ;
+    font-size: 20px;
+    padding:2px;
+    margin: 5px;
+    margin-top:0px;
+    color:grey;
+}
+
+.icon2{
+    background-color: white;
+    height: 100px;
+    width: 300px;
+    margin:20px;
+    border-radius:5px;
+    padding: 5px;
+    text-align: center;
+}
+.icon{
+    border-radius:5px;
+    border-color: grey;
+    height: 21px;
+    width: 21px;
+    margin-left: 140px;  
+    margin-top:20px;
+    margin-bottom:10px;
+
+}
+
+.text{
+    font-family: "Quicksand",sans-serif ;
+    font-size: 20px;
+    color: grey;
+    padding:2px;
+    height:40px;
+    width: 250px;
+    margin-left: 25px;
+    text-align: center;
+}
+
+.heading{
+    display:flex;
+    flex-wrap: nowrap;
+    margin: 20px;
+    margin-bottom:10px;
+    padding: 5px;
+    font-family:"Quicksand",sans-serif;
+    font-size: 15px;
+
+}
+
+
+
+
+.Rp{
+    font-family:"Quicksand", sans-serif;
+    font-size:15px;
+    margin-bottom:10px;
+    margin:20px;
+}
+
+.box4{
+    height: 100px;
+    width: 500px;
+    background-color: white;
+    margin-top:5px;
+    margin-left:10px;
+    border-radius:10px;
+}
+
+.heading1{
+    font-family:"Quicksand", sans-serif ;
+    font-size: 15px;
+
+}
+.heading2{
+    font-family: "Quicksand", sans-serif ;
+    font-size: 15px;
+    color: grey;
+}
+
+.jovian-responsive-page{
+    padding:15px;
+    display: flex;
+}
+
+.box4{
+    margin-left: 12px;
+}
